@@ -7,3 +7,9 @@
 - [ ] Convert my first blog post into an actual webpage.
 
 ## Review
+
+This FFmpeg command inverts the colors in a video, rotates the hue by 180 degrees, and adjusts contrast and saturation. It writes the edited clip to a new file.
+
+```bash
+ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output.mp4
+```
